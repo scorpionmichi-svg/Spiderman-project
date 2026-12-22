@@ -1,0 +1,6 @@
+{
+  "name": "Spider Swing 3D",
+  "description": "Juego 3D de balanceo con telarañas entre rascacielos con física de péndulo realista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
